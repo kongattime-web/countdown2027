@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>นับถอยหลังปีใหม่ 2027</title>
+<meta name="claude:search" content="นาฬิกานับถอยหลังถึงปีใหม่ 2027 ตามเวลาไทย สไตล์ขาวเทามินิมอลมีคลื่นเส้นขยับช้า ๆ เมื่อครบแล้วนับเดินหน้าต่อแบบ + แบบนาฬิกาปล่อยจรวด">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#121210;--paper:#f4f4f5;--shade:#dddee0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html,body{height:100%;margin:0}
+html{background:var(--paper)}
+body{overflow:hidden;font-family:Montserrat,system-ui,sans-serif;color:var(--ink);background:linear-gradient(160deg,var(--shade),var(--paper) 55%,#f8f8f8 80%,#e9e9eb);display:flex;align-items:flex-end}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+#clock{position:relative;display:flex;align-items:flex-start;margin:0 0 18% 6vw;font-weight:500;font-size:min(10.5vw,26vh,150px);line-height:1;white-space:nowrap}
+.g{display:flex;flex-direction:column;align-items:center}
+.n{display:flex}
+.n i{font-style:normal;width:.69em;text-align:center}
+.g small{font-size:max(12px,.14em);font-weight:400;margin-top:.9em}
+.s{width:.45em;text-align:center}
+.p{margin-right:.25em}
+@media (orientation:portrait){body{align-items:center}#clock{margin:0 auto}}
+#online{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));left:6vw;font-size:14px}
+#open,#send{font:600 14px Montserrat,sans-serif;border:1.5px solid var(--ink);border-radius:99px;background:var(--paper);color:var(--ink);padding:10px 20px;cursor:pointer}
+#open{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:3}
+#chat{position:fixed;right:16px;bottom:calc(68px + env(safe-area-inset-bottom,0px));width:min(320px,calc(100vw - 32px));height:min(400px,60%);display:flex;flex-direction:column;gap:8px;padding:12px;box-sizing:border-box;background:#fff;border:1.5px solid var(--ink);z-index:3;font-size:14px}
+#chat[hidden]{display:none}
+#log{flex:1;overflow-y:auto;overflow-wrap:anywhere}
+#log p{margin:0 0 8px}
+#chat input{font:16px Montserrat,sans-serif;padding:8px;border:1px solid var(--ink);border-radius:0;min-width:0}
+#row{display:flex;gap:6px}#row input{flex:1}
+body.big,body.done{align-items:center;justify-content:center}
+.big #clock,.done #clock{margin:0 auto}
+.big #clock{font-size:min(45vw,60vh);animation:beat 1s ease-out}
+.big .g small,.done .g small{display:none}
+@keyframes beat{from{transform:scale(1.18)}to{transform:scale(1)}}
+#hny{display:none;position:relative;text-align:center;padding:0 6vw;font-weight:600;font-size:min(8vw,12vh,80px);line-height:1.35}
+#hny span{display:block;font-size:.45em;font-weight:500;margin-top:.5em}
+.done{flex-direction:column}
+.done #hny{display:block;animation:rise 1.2s ease-out}
+.done #clock{font-size:min(7vw,48px);margin-top:28px}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}
+#intro{position:fixed;inset:0;z-index:9;display:flex;flex-direction:column;cursor:pointer}
+#intro b{flex:1;background:var(--ink);margin-bottom:-1px;animation:out .8s 1.9s cubic-bezier(.7,0,.2,1) forwards}
+#intro b:nth-child(even){--to:101%}
+#intro b:nth-child(2){animation-delay:2s}#intro b:nth-child(3){animation-delay:2.1s}#intro b:nth-child(4){animation-delay:2.2s}#intro b:nth-child(5){animation-delay:2.3s}
+@keyframes out{to{transform:translateX(var(--to,-101%))}}
+#intro div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-size:min(22vw,180px);font-weight:600;animation:title 2.2s forwards}
+#intro small{font-size:max(16px,.14em);font-weight:400}
+@keyframes title{0%{opacity:0;letter-spacing:.4em}30%,80%{opacity:1;letter-spacing:.02em}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){#intro{display:none}.big #clock,.done #hny{animation:none}}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+#snd{position:fixed;right:16px;top:calc(10px + env(safe-area-inset-top,0px));font:14px Montserrat,sans-serif;background:var(--paper);border:1px solid var(--ink);border-radius:99px;padding:6px 14px;z-index:3}
+.up #clock{font-size:min(8.6vw,22vh,120px)}
+.done #clock{display:none}
+.done #hny{animation:none}
+#hny i{display:inline-block;font-style:normal;margin:0 .15em;opacity:0;animation:word 1.6s cubic-bezier(.2,.8,.2,1) forwards}
+#hny.s0{font-size:min(30vw,45vh)}
+#hny.s2 i{display:block}
+#hny.s2 i:not(:first-child){font-size:.55em}
+@keyframes word{from{opacity:0;transform:translateY(.8em) scale(1.3);filter:blur(12px)}to{opacity:1;transform:none;filter:none}}
+.x{border:0;background:none;cursor:pointer;margin-left:6px}
+</style>
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<div id="hny" aria-live="polite"></div>
+<div id="clock" role="timer"></div>
+<div id="online">กำลังเชื่อมต่อ…</div>
+<button id="open">แชท</button>
+<form id="chat" hidden>
+<div id="admin" hidden><input id="em" type="email" placeholder="อีเมลเจ้าของ"><input id="pw" type="password" placeholder="รหัสผ่าน"><button type="button" id="login">เข้าสู่ระบบ</button></div>
+<div id="log" aria-live="polite">กำลังเชื่อมต่อแชท…</div>
+<input id="name" maxlength="20" placeholder="ชื่อของคุณ" aria-label="ชื่อของคุณ">
+<div id="row"><input id="msg" maxlength="200" placeholder="พิมพ์ข้อความ" aria-label="ข้อความ"><button id="send">ส่ง</button></div>
+</form>
+<canvas id="fx" aria-hidden="true"></canvas>
+<button id="snd">เปิดเสียง</button>
+<div id="intro"><b></b><b></b><b></b><b></b><b></b><div>2570<small>นับถอยหลังสู่ปีใหม่</small></div></div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script>
+// เปลี่ยนเวลาเป้าหมายได้ตรงนี้ (+07:00 = เวลาไทย)
+let target = Date.parse('2027-01-01T00:00:00+07:00');
+// เติม #test ท้ายลิงก์ เพื่อลองดูตอนครบ (เหลือ 18 วินาที)
+if (location.hash.includes('test')) target = Date.now() + 18000;
+
+const clock = document.getElementById('clock');
+const two = n => String(n).padStart(2, '0');
+const group = (v, label) => '<span class="g"><span class="n">' + [...v].map(d => '<i>' + d + '</i>').join('') + '</span><small>' + label + '</small></span>';
+let last = '', scene = -1, lastTick = 0, ac = null;
+const scenes = [['2570'], ['Happy', 'New', 'Year'], ['Happy New Year', 'ขอให้ปี 2570', 'เป็นปีที่ดีของทุกคน']];
+function show(n) {
+  const el = document.getElementById('hny');
+  el.className = 's' + n;
+  el.innerHTML = n < 0 ? '' : scenes[n].map((w, i) => '<i style="animation-delay:' + i * .7 + 's">' + w + '</i>').join(' ');
+}
+function sound() {
+  ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+  ac.resume();
+  document.getElementById('snd').hidden = true;
+}
+function beep(f, len) {
+  if (!ac) return;
+  const o = ac.createOscillator(), g = ac.createGain(), now = ac.currentTime;
+  o.frequency.value = f;
+  g.gain.setValueAtTime(.2, now);
+  g.gain.exponentialRampToValueAtTime(.001, now + len);
+  o.connect(g).connect(ac.destination);
+  o.start(); o.stop(now + len);
+}
+function boom() {
+  if (!ac) return;
+  const b = ac.createBuffer(1, ac.sampleRate, ac.sampleRate), a = b.getChannelData(0);
+  for (let i = 0; i < a.length; i++) a[i] = (Math.random() * 2 - 1) * Math.exp(-i / (ac.sampleRate * .18));
+  const src = ac.createBufferSource(), f = ac.createBiquadFilter();
+  f.type = 'lowpass'; f.frequency.value = 700;
+  src.buffer = b; src.connect(f).connect(ac.destination); src.start();
+}
+function tick() {
+  const diff = target - Date.now();
+  const up = diff <= 0;
+  let t = up ? Math.floor(-diff / 1000) : Math.ceil(diff / 1000);
+  const d = Math.floor(t / 86400), h = Math.floor(t / 3600) % 24, m = Math.floor(t / 60) % 60, s = t % 60;
+  const parts = [[two(d), 'วัน'], [two(h), 'ชั่วโมง'], [two(m), 'นาที'], [two(s), 'วินาที']];
+  // หลังครบ: เริ่มที่ + 00:00 แล้วค่อยเพิ่มชั่วโมงและวัน
+  const big = !up && t <= 10;
+  if (big && !document.body.classList.contains('big')) $('chat').hidden = true;
+  document.body.classList.toggle('big', big);
+  // ข้อความปีใหม่อยู่ 10 วินาที แล้วกลับเป็นนาฬิกาแบบเดิมที่นับบวก
+  document.body.classList.toggle('up', up);
+  const sc = up && diff > -30000 ? Math.floor(-diff / 10000) : -1;
+  document.body.classList.toggle('done', sc >= 0);
+  if (sc !== scene) show(scene = sc);
+  if (big && t !== lastTick) { lastTick = t; beep(t <= 3 ? 1320 : 880, .12); }
+  const shown = parts;
+  const html = big ? '<span class="n">' + t + '</span>' : (up ? '<span class="p">T+</span>' : '') + shown.map(p => group(...p)).join('<span class="s">:</span>');
+  if (html !== last) {
+    clock.innerHTML = last = html;
+    if (big) { clock.style.animation = 'none'; clock.offsetWidth; clock.style.animation = ''; }
+  }
+}
+const $ = id => document.getElementById(id);
+tick();
+setInterval(tick, 100);
+
+const c = document.getElementById('c'), x = c.getContext('2d');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W, H;
+function size() {
+  const r = Math.min(devicePixelRatio || 1, 2);
+  W = innerWidth; H = innerHeight;
+  c.width = W * r; c.height = H * r;
+  x.setTransform(r, 0, 0, r, 0, 0);
+}
+// ริบบิ้นแต่ละเส้น: [ตำแหน่งสูง, ความชัน, ความกว้าง, เฟส]
+const ribbons = [[.14, -.12, .17, 0], [.78, -.38, .2, 2.2], [.92, -.3, .14, 4.4]];
+function draw(ms) {
+  const t = still ? 0 : ms / 9000;
+  x.clearRect(0, 0, W, H);
+  x.lineWidth = 1;
+  for (const [base, slope, wide, ph] of ribbons) {
+    for (let i = 0; i < 36; i++) {
+      const k = i / 35;
+      x.strokeStyle = i % 3 ? 'rgba(255,255,255,.85)' : 'rgba(150,152,158,.16)';
+      x.beginPath();
+      for (let px = -10; px <= W + 20; px += 10) {
+        const u = px / W;
+        const mid = base + slope * u + .07 * Math.sin(u * 7 + ph + t);
+        const twist = wide * Math.sin(u * 5 + ph - t * .7);
+        const y = H * (mid + (k - .5) * twist + .025 * Math.sin(u * 11 + k * 3 + t));
+        px < 0 ? x.moveTo(px, y) : x.lineTo(px, y);
+      }
+      x.stroke();
+    }
+  }
+  if (!still) requestAnimationFrame(draw);
+}
+addEventListener('resize', () => { size(); if (still) draw(0); });
+size();
+draw(0);
+
+const intro = $('intro');
+intro.onclick = () => { sound(); intro.remove(); };
+$('snd').onclick = sound;
+
+// พลุและกระดาษโปรย
+const fc = $('fx'), f = fc.getContext('2d');
+let bits = [], next = 0;
+function fx(ms) {
+  if (fc.width !== innerWidth || fc.height !== innerHeight) { fc.width = innerWidth; fc.height = innerHeight; }
+  f.clearRect(0, 0, fc.width, fc.height);
+  if (scene >= 0 && !still) {
+    if (ms > next) {
+      next = ms + 700;
+      const px = fc.width * (.15 + Math.random() * .7), py = fc.height * (.12 + Math.random() * .4);
+      for (let i = 0; i < 60; i++) { const a = i / 60 * 6.283, v = 2 + Math.random() * 3; bits.push({ x: px, y: py, vx: Math.cos(a) * v, vy: Math.sin(a) * v, life: 70, w: 3 }); }
+      boom();
+    }
+    for (let i = 0; i < 2; i++) bits.push({ x: Math.random() * fc.width, y: -10, vx: Math.random() - .5, vy: 2 + Math.random() * 2, life: 300, w: 8 });
+  }
+  bits = bits.filter(p => --p.life > 0 && p.y < fc.height);
+  for (const p of bits) {
+    p.x += p.vx; p.y += p.vy;
+    if (p.w === 3) { p.vy += .04; p.vx *= .98; }
+    f.fillStyle = p.life % 40 < 20 ? '#121210' : '#97989e';
+    f.fillRect(p.x, p.y, p.w, p.w === 3 ? 3 : 4 + 6 * Math.abs(Math.sin(p.life / 9)));
+  }
+  requestAnimationFrame(fx);
+}
+requestAnimationFrame(fx);
+setTimeout(() => intro.remove(), 3200);
+
+$('open').onclick = () => { $('chat').hidden = !$('chat').hidden; $('log').scrollTop = $('log').scrollHeight; };
+
+// ===== ใส่ค่าจาก Firebase ของคุณตรงนี้ =====
+const firebaseConfig = {
+  apiKey: 'AIzaSyCvHR7mF95VyRK1-4vuRO1WPHAsUdPatPk',
+  authDomain: 'countdown2027-d2a63.firebaseapp.com',
+  databaseURL: 'https://countdown2027-d2a63-default-rtdb.asia-southeast1.firebasedatabase.app',
+  projectId: 'countdown2027-d2a63',
+  appId: '1:304638612174:web:c1cb9c07a799731ad8769f'
+};
+
+let chatRef = null, owner = false, rows = [];
+function note(text) {
+  const p = document.createElement('p');
+  p.textContent = text;
+  $('log').append(p);
+}
+function render() {
+  $('log').replaceChildren();
+  for (const { key, v } of rows) {
+    const p = document.createElement('p'), who = document.createElement('strong');
+    who.textContent = v.n + ': ';
+    p.append(who, String(v.m));
+    if (owner) {
+      const x = document.createElement('button');
+      x.type = 'button'; x.className = 'x'; x.textContent = 'ลบ';
+      x.onclick = () => chatRef.child(key).remove().catch(() => note('ลบไม่ได้'));
+      p.append(x);
+    }
+    $('log').append(p);
+  }
+  if (!rows.length) note('ยังไม่มีข้อความ ทักคนแรกเลย');
+  $('log').scrollTop = $('log').scrollHeight;
+}
+if (window.firebase && !firebaseConfig.apiKey.startsWith('PASTE')) {
+  firebase.initializeApp(firebaseConfig);
+  const db = firebase.database(), online = db.ref('presence');
+  db.ref('.info/connected').on('value', s => {
+    if (!s.val()) return;
+    const me = online.push();
+    me.onDisconnect().remove();
+    me.set(true);
+  });
+  online.on('value', s => { $('online').textContent = '● ออนไลน์ ' + s.numChildren() + ' คน'; });
+  chatRef = db.ref('chat');
+  chatRef.limitToLast(50).on('value', s => {
+    rows = [];
+    s.forEach(c => { rows.push({ key: c.key, v: c.val() }); });
+    render();
+  });
+  if (location.hash.includes('admin')) { $('admin').hidden = false; $('chat').hidden = false; }
+  $('login').onclick = () => firebase.auth().signInWithEmailAndPassword($('em').value, $('pw').value).catch(() => note('เข้าสู่ระบบไม่สำเร็จ'));
+  firebase.auth().onAuthStateChanged(u => { owner = !!u; if (u) $('admin').hidden = true; render(); });
+} else {
+  $('online').textContent = '';
+  $('log').textContent = 'ยังไม่ได้ตั้งค่า Firebase';
+  $('send').disabled = true;
+}
+$('chat').onsubmit = e => {
+  e.preventDefault();
+  const m = $('msg').value.trim();
+  if (!m || !chatRef) return;
+  $('msg').value = '';
+  chatRef.push({ n: $('name').value.trim() || 'ผู้ชม', m, at: firebase.database.ServerValue.TIMESTAMP })
+    .catch(() => { $('msg').value = m; note('ส่งไม่ได้'); });
+};
+</script>
+</body>
+</html>
